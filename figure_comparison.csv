@@ -1,0 +1,22 @@
+stage,statistic,file_value,published_value,diff,agrees
+Stage1,first quartile,-6.415,-6.421,-0.006,yes (within 0.03)
+Stage1,median,-5.747,-5.745,+0.002,yes (within 0.03)
+Stage1,third quartile,-5.236,-5.232,+0.004,yes (within 0.03)
+Stage1,outline top vs file maximum,-4.500,-4.000,+0.500,two Scott bandwidths = 0.520
+Stage1,outline bottom vs file minimum,-8.717,-9.219,-0.502,two Scott bandwidths = 0.520
+Stage1,outline half-width vs file kernel density (correlation),n = 300,449 pixel rows,,r = 0.9930
+Stage1,cells reproduced by replay.py,300,,,300
+Stage2,first quartile,-7.064,-7.076,-0.012,yes (within 0.03)
+Stage2,median,-6.515,-6.513,+0.002,yes (within 0.03)
+Stage2,third quartile,-6.007,-6.004,+0.003,yes (within 0.03)
+Stage2,outline top vs file maximum,-5.600,-5.165,+0.435,two Scott bandwidths = 0.436
+Stage2,outline bottom vs file minimum,-8.477,-8.905,-0.428,two Scott bandwidths = 0.436
+Stage2,outline half-width vs file kernel density (correlation),n = 300,322 pixel rows,,r = 0.9881
+Stage2,cells reproduced by replay.py,300,,,300
+Stage3,first quartile,-8.893,-8.916,-0.023,yes (within 0.03)
+Stage3,median,-8.500,-8.498,+0.001,yes (within 0.03)
+Stage3,third quartile,-8.125,-8.114,+0.012,yes (within 0.03)
+Stage3,outline top vs file maximum,-7.277,-6.808,+0.469,two Scott bandwidths = 0.498
+Stage3,outline bottom vs file minimum,-9.500,-9.965,-0.465,two Scott bandwidths = 0.498
+Stage3,outline half-width vs file kernel density (correlation),n = 50,272 pixel rows,,r = 0.9922
+Stage3,cells reproduced by replay.py,50,,,50

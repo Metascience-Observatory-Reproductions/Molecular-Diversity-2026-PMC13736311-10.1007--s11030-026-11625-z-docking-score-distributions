@@ -1,0 +1,16 @@
+stage,mark,pixel_row,value
+Stage1,first quartile,278.8,-6.421
+Stage1,median,220.8,-5.745
+Stage1,third quartile,176.8,-5.232
+Stage1,outline top,71,-4.000
+Stage1,outline bottom,519,-9.219
+Stage2,first quartile,335.0,-7.076
+Stage2,median,286.7,-6.513
+Stage2,third quartile,243.0,-6.004
+Stage2,outline top,171,-5.165
+Stage2,outline bottom,492,-8.905
+Stage3,first quartile,492.9,-8.916
+Stage3,median,457.1,-8.498
+Stage3,third quartile,424.1,-8.114
+Stage3,outline top,312,-6.808
+Stage3,outline bottom,583,-9.965
