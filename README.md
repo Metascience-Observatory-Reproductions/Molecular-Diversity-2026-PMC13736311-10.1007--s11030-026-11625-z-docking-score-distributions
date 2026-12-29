@@ -255,6 +255,7 @@ cover the rest of the reproduction.
 | `compare.csv` | file line, column, stream position, bound flag, published, generated, diff |
 | `checks.py` | byte-level comparison, summaries, text statements, Fig. 1B summary, precision, code and preprint checks |
 | `make_overlays.py` | measures Fig. 1B in the article PDF and compares it with the file |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure_points.csv` | Fig. 1B comparison per stage, and the measured marks |
 | `overlays/figure_1b_replot.png` | the file's values replotted with the measured published marks |
 | `screen/` | CSV transcriptions of Supplementary Materials 3 and 6 and their `rngdetect screen` output |
@@ -267,7 +268,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py    # needs sources/10.1007--s11030-026-11625-z.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
